@@ -1,0 +1,9 @@
+node_modules/
+dist/
+*.tsbuildinfo
+__pycache__/
+*.py[cod]
+.venv/
+.env
+backend/data/*.corrupt
+backend/data/*.tmp
